@@ -8,6 +8,7 @@ export default function Dashboard() {
     const router = useRouter();
 
     useEffect(() => {
+        router.push('dashboard/module_EmployeeManagement/InsuranceManagement/Health_Insurance/Profile');
     }, []);
 
     return (
