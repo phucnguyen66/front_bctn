@@ -7,13 +7,10 @@ export default function Dashboard() {
 
     const router = useRouter();
 
-    useEffect(() => {
-        router.push('dashboard/module_EmployeeManagement/InsuranceManagement/Health_Insurance/Profile');
-    }, []);
 
     return (
-        <div className='flex flex-col items-center justify-center min-h-screen'>
-
+        <div className='bg-white  min-h-screen text-gray-700 text-[50px] text-center'>
+            Vui lòng chọn chức năng
         </div>
     );
 }
