@@ -1,12 +1,15 @@
 'use client';
 
+
 import NavCustom from '@/app/dashboard/components/NavCustom';
 import Nav from '@/app/dashboard/components/NavCustom';
+
 import { useRouter } from 'next/navigation';
 
 export default function Home() {
 
   const router = useRouter();
+
 
 
 
@@ -16,6 +19,7 @@ export default function Home() {
         <h1 className='mb-4 text-lg font-semibold'>TRANG HỒ SƠ BẢO HIỂM Y TẾ</h1>
 
       </div>
+
     </div>
   );
 }
