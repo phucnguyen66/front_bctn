@@ -7,7 +7,7 @@ export default function module_EmployeeManagement() {
 
 
     return (
-        <div className=' min-h-screen bg-white text-gray-700 shadow-md p-4'>
+        <div className=' min-h-screen bg-white text-gray-700 gap-4 p-4'>
                 Trang quản lý nhân sự
         </div>
     );
