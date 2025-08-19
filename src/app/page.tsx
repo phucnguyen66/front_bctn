@@ -9,7 +9,11 @@ export default function Home() {
 
   useEffect(() => {
 
+<<<<<<< Updated upstream
     router.push('/dashboard/');
+=======
+    router.push('/login/login');
+>>>>>>> Stashed changes
 
   }, []);
 
